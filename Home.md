@@ -1,6 +1,15 @@
 Welcome to the ue5_FPS_Multiplayer_demo wiki!
 
 
+//////////////////////////////////////////////////////////////////// PlayerController.h
+
+public:
+	// Make it replicated
+	// Set replicated rule
+	UPROPERTY(Replicated, BlueprintReadOnly, Category = "Gameplay");
+	bool bIsCarryingObjective;
+
+
 ////////////////////////////////////////////////////////////////////////////// END ZONE
 --------------------------------------------------------------------------------------
 
